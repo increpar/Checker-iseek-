@@ -12,7 +12,7 @@ Execução local, simples e educacional.
 ## Como usar
 
 ```bash
-git clone https://github.com/SEUUSER/iseek-login-checker.git
+git clone https://github.com/increpar/Checker-iseek-.git
 cd iseek-login-checker
 pip install -r requirements.txt
 python iseek_checker.py
